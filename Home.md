@@ -1,10 +1,10 @@
 # Examples
 
 
-
+>Regular Text Input:
 ```text>> Hello World!```
 
->Output:
+>Big Text Output:
 ```
 _      _ _        __        __         _     _ _
 | | | | ___| | | ___   \ \      / /__  _ __| | __| | |
