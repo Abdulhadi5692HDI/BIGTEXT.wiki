@@ -17,6 +17,7 @@ _      _ _        __        __         _     _ _
 
 # Syntax
 ``` sh app.sh```
+>or ```app.sh``` without and / or ./
 
 ```text>> <any text>```
 ```
