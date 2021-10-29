@@ -27,7 +27,7 @@ _____ _______  _______
   | | | |___ /  \  | |
   |_| 
 
-
+```
 # To activate a mod (only 1)
 >In console write:
 
