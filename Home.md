@@ -26,3 +26,11 @@ _____ _______  _______
   | | |  _|  \  /  | |
   | | | |___ /  \  | |
   |_| 
+
+
+# To activate a mod (only 1)
+>In console write:
+
+``` echo "sh ~/../usr/share/modules/Example/bin/mod.sh" > ~/../usr/bigtext
+
+> Note: this only works for termux with the  debian package installation
