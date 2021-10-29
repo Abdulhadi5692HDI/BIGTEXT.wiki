@@ -32,5 +32,6 @@ _____ _______  _______
 >In console write:
 
 ``` echo "sh ~/../usr/share/modules/Example/bin/mod.sh" > ~/../usr/bigtext
+```
 
 > Note: this only works for termux with the  debian package installation
