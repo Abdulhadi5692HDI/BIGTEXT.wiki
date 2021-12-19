@@ -32,7 +32,7 @@ _____ _______  _______
 >In console write:
 
 ``` 
-echo "sh ~/../usr/share/modules/Example/bin/mod.sh" > ~/../usr/bigtext
+echo "sh ~/../usr/share/modules/<NAME>/bin/mod.sh" > ~/../usr/bigtext
 
 ```
 
